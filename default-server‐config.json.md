@@ -50,6 +50,14 @@
       ]
     }
   ],
-  "blacklisted-blocks": []
+  "blacklisted-blocks": [
+    {
+      "block-ids": [],
+      "block-tags": [
+        "#minecraft:shulker_boxes"
+      ],
+      "blockstates": []
+    }
+  ]
 }
 ```
