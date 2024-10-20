@@ -1,5 +1,5 @@
 # Configuration
-The sit mod has 2 config files, the [server-config](#configuration) and the [sitting-config]().
+The sit mod has 2 config files, the [server-config](#server-configjson) and the [sitting-config](#sitting-configjson).
 
 ## server-config.json
 
@@ -34,22 +34,21 @@ Enables certain preset sitting blocks, can be overwritten by custom blocks or bl
 Enables the custom-blocks json block, to allow for custom sit blocks
 
 ### custom-blocks
-**Type:** [Custom Block](#custom-block) List
+**Type:** [Sitting Block](#sitting-block) List
 
 
 ### blacklisted-blocks
-**Type:** String List
-\
-**Example:** `"!minecraft:warped_stem", "minecraft:polished_basalt"`
+**Type:** [Custom Block](#custom-block) List
 
-The list of blacklisted sitting blocks. (block id's only)
+The list of blocks that can't be sit on. This is useful for blocking certain blocks from a wide custom block selection.
 
 Put a `!` in front of block entries that are not allowed in the custom block.
 
 
 
 
-## Custom Block
+## Sitting Block
+A custom block entry with an extra field for sitting height
 
 ### sitting-height
 **Type:** Double
@@ -57,6 +56,14 @@ Put a `!` in front of block entries that are not allowed in the custom block.
 **Example:** `0.437`
 
 Sets the sitting height for the custom block
+
+### [Custom Block](#custom-block)
+The rest are the same as Custom Block fields
+
+
+
+## Custom Block
+Specifies a custom block, can be used to select multiple blocks at once.
 
 ### block-ids
 **Type:** String List
