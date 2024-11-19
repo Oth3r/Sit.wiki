@@ -54,6 +54,8 @@ A custom block entry with an extra field for sitting height
 **Type:** Double
 \
 **Example:** `0.437`
+\
+**Range:** `0 - 1`
 
 Sets the sitting height for the custom block
 
@@ -142,20 +144,29 @@ The state the hand has to be in to sit.
 ### filter
 The hand filter. Only used if `FILTER` is selected in the requirement.
 
-#### block
+#### invert-filter
+**Type:** Boolean
+Inverts the filter selection when true.
+
+
+#### presets
+The selection of preset hand filters to choose from.
+
+##### block
 **Type:** Boolean
 
 Allows blocks to be held when sitting.
 
-#### food
+##### food
 **Type:** Boolean
 
 Allows food items to be held when sitting.
 
-#### usable
+##### usable
 **Type:** Boolean
 
 Allows usable items to be held when sitting. (shields, bows, ect.)
+
 
 #### custom items
 Custom items to be (or not be) filtered.
